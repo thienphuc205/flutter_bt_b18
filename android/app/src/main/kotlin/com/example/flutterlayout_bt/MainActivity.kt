@@ -1,0 +1,5 @@
+package com.example.flutterlayout_bt
+
+import io.flutter.embedding.android.FlutterActivity
+
+class MainActivity : FlutterActivity()
